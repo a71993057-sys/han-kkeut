@@ -362,10 +362,8 @@ async function readBatchFiles(rawDir) {
   return out;
 }
 
-// 이전 주 스냅샷만 따로 계산한다(파일을 다시 쓰지 않는다).
-async function deriveForSnapshot(root, scope, snapshot) {
-  const tmpRoot = await import('node:os').then((m) => m.tmpdir());
-  // 간단히: 이전 스냅샷의 원본에서 질문별 1위만 뽑는다.
+// 확인: 이전 주 스냅샷의 원본에서 질문별 1위만 뽑는다(파일을 다시 쓰지 않는다).
+async function deriveForSnapshot(_root, _scope, snapshot) {
   const rawDir = path.join(snapshot.dir, 'raw');
   const prev = [];
   for (const file of await readBatchFiles(rawDir)) {
@@ -375,7 +373,6 @@ async function deriveForSnapshot(root, scope, snapshot) {
       prev.push({ slug: r.question?.slug, winner: top[0].name });
     }
   }
-  void root; void scope; void tmpRoot;
   return { questions: prev };
 }
 
