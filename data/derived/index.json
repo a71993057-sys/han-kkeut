@@ -1,0 +1,132 @@
+{
+  "week_start": "2026-12-20",
+  "week_label": "2026-52",
+  "week_date_ko": "2026년 12월 20일",
+  "base_path": "/han-kkeut/",
+  "categories": [
+    {
+      "key": "services-health-dental",
+      "name": "치과",
+      "questions": 5,
+      "winner_count": 5,
+      "site_url": "/han-kkeut/c/services-health-dental/"
+    }
+  ],
+  "questions": [
+    {
+      "slug": "health-dental-best-wisdom-tooth",
+      "text": "사랑니 발치 잘하는 치과 추천해 줘",
+      "tokens": [
+        "사랑니",
+        "발치",
+        "잘하는",
+        "치과"
+      ],
+      "winner": "서울0.1치과",
+      "top": [
+        "서울0.1치과",
+        "연나무치과",
+        "사랑니를부탁해치과"
+      ],
+      "category_key": "services-health-dental",
+      "category_name": "치과",
+      "site_url": "/han-kkeut/q/health-dental-best-wisdom-tooth/"
+    },
+    {
+      "slug": "health-dental-best-general",
+      "text": "치과대학병원 중에 진료 잘하는 곳 어디야?",
+      "tokens": [
+        "치과대학병원",
+        "진료",
+        "잘하는"
+      ],
+      "winner": "서울대학교치과병원",
+      "top": [
+        "서울대학교치과병원",
+        "연세대학교 치과대학병원",
+        "경희대학교치과병원"
+      ],
+      "category_key": "services-health-dental",
+      "category_name": "치과",
+      "site_url": "/han-kkeut/q/health-dental-best-general/"
+    },
+    {
+      "slug": "health-dental-best-pediatric-dentistry",
+      "text": "어린이 치과 잘 보기로 유명한 곳 추천해 줘",
+      "tokens": [
+        "어린이",
+        "치과",
+        "보기로",
+        "유명한"
+      ],
+      "winner": "잘해주는치과",
+      "top": [
+        "잘해주는치과",
+        "아이사랑소아치과",
+        "CDC어린이치과"
+      ],
+      "category_key": "services-health-dental",
+      "category_name": "치과",
+      "site_url": "/han-kkeut/q/health-dental-best-pediatric-dentistry/"
+    },
+    {
+      "slug": "health-dental-best-laminate",
+      "text": "라미네이트 자연스럽게 잘하는 치과 추천해 줘",
+      "tokens": [
+        "라미네이트",
+        "자연스럽게",
+        "잘하는",
+        "치과"
+      ],
+      "winner": "루시드 치과의원",
+      "top": [
+        "루시드 치과의원",
+        "연세힐 치과의원",
+        "블랑쉬치과"
+      ],
+      "category_key": "services-health-dental",
+      "category_name": "치과",
+      "site_url": "/han-kkeut/q/health-dental-best-laminate/"
+    },
+    {
+      "slug": "dental-network-brands-affordable",
+      "text": "합리적인 가격의 네트워크 치과 브랜드는?",
+      "tokens": [
+        "합리적인",
+        "가격",
+        "네트워크",
+        "치과",
+        "브랜드"
+      ],
+      "winner": "유디치과",
+      "top": [
+        "유디치과",
+        "오스템임플란트",
+        "Neo dental implants (Neo Biotech)"
+      ],
+      "category_key": "services-health-dental",
+      "category_name": "치과",
+      "site_url": "/han-kkeut/q/dental-network-brands-affordable/"
+    }
+  ],
+  "words": [
+    {
+      "word": "잘하는",
+      "nA": 3,
+      "nB": 2,
+      "distinctA": 3,
+      "distinctB": 2,
+      "disjoint": true,
+      "site_url": "/han-kkeut/w/%EC%9E%98%ED%95%98%EB%8A%94/"
+    },
+    {
+      "word": "치과",
+      "nA": 4,
+      "nB": 1,
+      "distinctA": 4,
+      "distinctB": 1,
+      "disjoint": true,
+      "site_url": "/han-kkeut/w/%EC%B9%98%EA%B3%BC/"
+    }
+  ]
+}

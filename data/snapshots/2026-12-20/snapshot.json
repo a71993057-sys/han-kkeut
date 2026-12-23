@@ -1,0 +1,28 @@
+{
+  "week_start": "2026-12-20",
+  "week_label": "2026-52",
+  "previous_week_start": null,
+  "methodology_version": "7.2",
+  "captured_at": "2026-12-23T13:40:00+09:00",
+  "source": "public-pages-manual",
+  "complete": false,
+  "note": "GenRank.com 공개 페이지(카테고리·질문 5개, 2026-52 주/2026-12-20 측정)에서 2026-12-23 직접 확인한 값으로 API 응답 형식에 맞춰 구성한 초기 스냅샷. API 키 연결 후 refresh가 같은 형식의 API 응답으로 대체한다.",
+  "partial_fields": [
+    "questions.intent",
+    "questions.signals",
+    "questions.first_measured_week",
+    "responses.response_text",
+    "responses.citations",
+    "cells_4w",
+    "entities.id",
+    "entities.slug"
+  ],
+  "source_pages": [
+    "https://www.genrank.com/ko-kr/c/services-health-dental",
+    "https://www.genrank.com/ko-kr/q/health-dental-best-wisdom-tooth",
+    "https://www.genrank.com/ko-kr/q/health-dental-best-general",
+    "https://www.genrank.com/ko-kr/q/health-dental-best-pediatric-dentistry",
+    "https://www.genrank.com/ko-kr/q/health-dental-best-laminate",
+    "https://www.genrank.com/ko-kr/q/dental-network-brands-affordable"
+  ]
+}

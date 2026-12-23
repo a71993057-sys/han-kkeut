@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "generated_at": "2026-12-23T13:40:00+09:00",
+    "snapshot_source": "public-page-manual"
+  },
+  "category": {
+    "key": "services-health-dental",
+    "name_ko": "치과",
+    "name_en": "Dental",
+    "name_ja": null,
+    "level": 2,
+    "geo_mode": "country"
+  },
+  "questions": [
+    {
+      "id": "q-health-dental-best-wisdom-tooth",
+      "slug": "health-dental-best-wisdom-tooth",
+      "text": "사랑니 발치 잘하는 치과 추천해 줘",
+      "intent": null,
+      "topic": "dental",
+      "region_id": null,
+      "status": "active",
+      "rank": {
+        "score": 100
+      },
+      "signals": null,
+      "estimates": [],
+      "first_measured_week": null,
+      "weeks_measured": 4,
+      "gate": {
+        "published": true,
+        "entities": 67,
+        "models_agreeing": null,
+        "weeks": 4
+      }
+    },
+    {
+      "id": "q-health-dental-best-general",
+      "slug": "health-dental-best-general",
+      "text": "치과대학병원 중에 진료 잘하는 곳 어디야?",
+      "intent": null,
+      "topic": "dental",
+      "region_id": null,
+      "status": "active",
+      "rank": {
+        "score": 50
+      },
+      "signals": null,
+      "estimates": [],
+      "first_measured_week": null,
+      "weeks_measured": 4,
+      "gate": {
+        "published": true,
+        "entities": 29,
+        "models_agreeing": null,
+        "weeks": 4
+      }
+    },
+    {
+      "id": "q-health-dental-best-pediatric-dentistry",
+      "slug": "health-dental-best-pediatric-dentistry",
+      "text": "어린이 치과 잘 보기로 유명한 곳 추천해 줘",
+      "intent": null,
+      "topic": "dental",
+      "region_id": null,
+      "status": "active",
+      "rank": {
+        "score": 38
+      },
+      "signals": null,
+      "estimates": [],
+      "first_measured_week": null,
+      "weeks_measured": 4,
+      "gate": {
+        "published": true,
+        "entities": 73,
+        "models_agreeing": null,
+        "weeks": 4
+      }
+    },
+    {
+      "id": "q-health-dental-best-laminate",
+      "slug": "health-dental-best-laminate",
+      "text": "라미네이트 자연스럽게 잘하는 치과 추천해 줘",
+      "intent": null,
+      "topic": "dental",
+      "region_id": null,
+      "status": "active",
+      "rank": {
+        "score": 25
+      },
+      "signals": null,
+      "estimates": [],
+      "first_measured_week": null,
+      "weeks_measured": 4,
+      "gate": {
+        "published": true,
+        "entities": 41,
+        "models_agreeing": null,
+        "weeks": 4
+      }
+    },
+    {
+      "id": "q-dental-network-brands-affordable",
+      "slug": "dental-network-brands-affordable",
+      "text": "합리적인 가격의 네트워크 치과 브랜드는?",
+      "intent": null,
+      "topic": "dental",
+      "region_id": null,
+      "status": "active",
+      "rank": {
+        "score": 0
+      },
+      "signals": null,
+      "estimates": [],
+      "first_measured_week": null,
+      "weeks_measured": 4,
+      "gate": {
+        "published": true,
+        "entities": 23,
+        "models_agreeing": null,
+        "weeks": 4
+      }
+    }
+  ],
+  "total": 5
+}

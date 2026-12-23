@@ -1,0 +1,105 @@
+{
+  "site": {
+    "name": "한 끗",
+    "repo": "han-kkeut",
+    "owner": "a71993057-sys",
+    "base_path": "/han-kkeut/",
+    "base_url": "https://a71993057-sys.github.io/han-kkeut/",
+    "repo_url": "https://github.com/a71993057-sys/han-kkeut"
+  },
+  "week_start": "2026-12-20",
+  "week_label": "2026-52",
+  "week_date_ko": "2026년 12월 20일",
+  "previous_week_start": null,
+  "generated_at": "2026-12-23T04:12:16.724Z",
+  "methodology_version": "7.2",
+  "calculation_version": "han-kkeut-1",
+  "source": "public-pages-manual",
+  "source_note": "GenRank.com 공개 페이지(카테고리·질문 5개, 2026-52 주/2026-12-20 측정)에서 2026-12-23 직접 확인한 값으로 API 응답 형식에 맞춰 구성한 초기 스냅샷. API 키 연결 후 refresh가 같은 형식의 API 응답으로 대체한다.",
+  "partial_fields": [
+    "questions.intent",
+    "questions.signals",
+    "questions.first_measured_week",
+    "responses.response_text",
+    "responses.citations",
+    "cells_4w",
+    "entities.id",
+    "entities.slug"
+  ],
+  "source_pages": [
+    "https://www.genrank.com/ko-kr/c/services-health-dental",
+    "https://www.genrank.com/ko-kr/q/health-dental-best-wisdom-tooth",
+    "https://www.genrank.com/ko-kr/q/health-dental-best-general",
+    "https://www.genrank.com/ko-kr/q/health-dental-best-pediatric-dentistry",
+    "https://www.genrank.com/ko-kr/q/health-dental-best-laminate",
+    "https://www.genrank.com/ko-kr/q/dental-network-brands-affordable"
+  ],
+  "is_sample": true,
+  "scope": {
+    "categories": 1,
+    "questions": 5,
+    "brands": 216
+  },
+  "refresh_status": {
+    "state": "sample",
+    "message": "아직 API 키가 연결되지 않아 공개 페이지에서 확인한 예시 스냅샷으로 만들었습니다.",
+    "at": "2026-12-23T13:40:00+09:00"
+  },
+  "quota": null,
+  "models": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "ChatGPT",
+      "model_label": null,
+      "provider": "OpenAI",
+      "weight": 0.25,
+      "web_search": true,
+      "collection": "api"
+    },
+    {
+      "model_id": "naver/ai-briefing",
+      "name": "네이버 AI 브리핑",
+      "model_label": null,
+      "provider": "NAVER",
+      "weight": 0.23,
+      "web_search": true,
+      "collection": "serp"
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude",
+      "model_label": null,
+      "provider": "Anthropic",
+      "weight": 0.19,
+      "web_search": true,
+      "collection": "api"
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini",
+      "model_label": null,
+      "provider": "Google",
+      "weight": 0.16,
+      "web_search": true,
+      "collection": "api"
+    },
+    {
+      "model_id": "google/ai-overview",
+      "name": "구글 AI 개요",
+      "model_label": null,
+      "provider": "Google",
+      "weight": 0.09,
+      "web_search": true,
+      "collection": "serp"
+    },
+    {
+      "model_id": "naver/ai-tab",
+      "name": "네이버 AI탭",
+      "model_label": null,
+      "provider": "NAVER",
+      "weight": 0.08,
+      "web_search": true,
+      "collection": "serp"
+    }
+  ]
+}

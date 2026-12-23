@@ -1,0 +1,755 @@
+[
+  {
+    "slug": "health-dental-best-wisdom-tooth",
+    "text": "사랑니 발치 잘하는 치과 추천해 줘",
+    "tokens": [
+      "사랑니",
+      "발치",
+      "잘하는",
+      "치과"
+    ],
+    "category_key": "services-health-dental",
+    "category_name": "치과",
+    "week_start": "2026-12-20",
+    "methodology_version": "7.2",
+    "winner": "서울0.1치과",
+    "top": [
+      {
+        "rank": 1,
+        "name": "서울0.1치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B80.1%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 2,
+        "name": "연나무치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EB%82%98%EB%AC%B4%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 3,
+        "name": "사랑니를부탁해치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%82%AC%EB%9E%91%EB%8B%88%EB%A5%BC%EB%B6%80%ED%83%81%ED%95%B4%EC%B9%98%EA%B3%BC"
+      }
+    ],
+    "top_all": [
+      {
+        "rank": 1,
+        "name": "서울0.1치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B80.1%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 2,
+        "name": "연나무치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EB%82%98%EB%AC%B4%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 3,
+        "name": "사랑니를부탁해치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%82%AC%EB%9E%91%EB%8B%88%EB%A5%BC%EB%B6%80%ED%83%81%ED%95%B4%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 4,
+        "name": "아크치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%95%84%ED%81%AC%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 5,
+        "name": "세상모든사랑니치과의원 (서울 강서구)",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%B8%EC%83%81%EB%AA%A8%EB%93%A0%EC%82%AC%EB%9E%91%EB%8B%88%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90%20(%EC%84%9C%EC%9A%B8%20%EA%B0%95%EC%84%9C%EA%B5%AC)"
+      },
+      {
+        "rank": 6,
+        "name": "이엔치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%97%94%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 7,
+        "name": "서울사랑니치과의원 (서울 종로·중구)",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%82%AC%EB%9E%91%EB%8B%88%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90%20(%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%C2%B7%EC%A4%91%EA%B5%AC)"
+      },
+      {
+        "rank": 8,
+        "name": "서울대학교치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 9,
+        "name": "메이트치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%A9%94%EC%9D%B4%ED%8A%B8%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 10,
+        "name": "사랑니빠지는구강악안면외과치과의원 (인천 남동구)",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%82%AC%EB%9E%91%EB%8B%88%EB%B9%A0%EC%A7%80%EB%8A%94%EA%B5%AC%EA%B0%95%EC%95%85%EC%95%88%EB%A9%B4%EC%99%B8%EA%B3%BC%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90%20(%EC%9D%B8%EC%B2%9C%20%EB%82%A8%EB%8F%99%EA%B5%AC)"
+      }
+    ],
+    "mentions": {
+      "openai/gpt-6-luna": false,
+      "naver/ai-briefing": false,
+      "anthropic/claude-haiku-5.5": false,
+      "google/gemini-3.5-flash-lite": false,
+      "google/ai-overview": false,
+      "naver/ai-tab": false
+    },
+    "mentioned_count": 0,
+    "measured_models": 6,
+    "question_rank_score": 100,
+    "brands_named": 67,
+    "genrank_url": "https://www.genrank.com/ko-kr/q/health-dental-best-wisdom-tooth",
+    "site_url": "/han-kkeut/q/health-dental-best-wisdom-tooth/",
+    "responses_measured_at": [
+      {
+        "model_id": "openai/gpt-6-luna",
+        "status": "empty",
+        "names_count": 0
+      },
+      {
+        "model_id": "naver/ai-briefing",
+        "status": "ok",
+        "names_count": 2
+      },
+      {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "status": "ok",
+        "names_count": 10
+      },
+      {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "status": "empty",
+        "names_count": 0
+      },
+      {
+        "model_id": "google/ai-overview",
+        "status": "ok",
+        "names_count": 10
+      },
+      {
+        "model_id": "naver/ai-tab",
+        "status": "ok",
+        "names_count": 10
+      }
+    ],
+    "word_links": [
+      {
+        "word": "잘하는",
+        "site_url": "/han-kkeut/w/%EC%9E%98%ED%95%98%EB%8A%94/"
+      },
+      {
+        "word": "치과",
+        "site_url": "/han-kkeut/w/%EC%B9%98%EA%B3%BC/"
+      }
+    ]
+  },
+  {
+    "slug": "health-dental-best-general",
+    "text": "치과대학병원 중에 진료 잘하는 곳 어디야?",
+    "tokens": [
+      "치과대학병원",
+      "진료",
+      "잘하는"
+    ],
+    "category_key": "services-health-dental",
+    "category_name": "치과",
+    "week_start": "2026-12-20",
+    "methodology_version": "7.2",
+    "winner": "서울대학교치과병원",
+    "top": [
+      {
+        "rank": 1,
+        "name": "서울대학교치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 2,
+        "name": "연세대학교 치과대학병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%8C%80%ED%95%99%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 3,
+        "name": "경희대학교치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      }
+    ],
+    "top_all": [
+      {
+        "rank": 1,
+        "name": "서울대학교치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 2,
+        "name": "연세대학교 치과대학병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%8C%80%ED%95%99%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 3,
+        "name": "경희대학교치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 4,
+        "name": "부산대학교 치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%B6%80%EC%82%B0%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 5,
+        "name": "단국대학교 치과대학병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%8C%80%ED%95%99%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 6,
+        "name": "경북대학교 치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 7,
+        "name": "조선대학교 치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%A1%B0%EC%84%A0%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 8,
+        "name": "전남대학교 치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%A0%84%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 9,
+        "name": "양산부산대학교치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%96%91%EC%82%B0%EB%B6%80%EC%82%B0%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 10,
+        "name": "연세대",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EC%84%B8%EB%8C%80"
+      }
+    ],
+    "mentions": {
+      "openai/gpt-6-luna": true,
+      "naver/ai-briefing": false,
+      "anthropic/claude-haiku-5.5": false,
+      "google/gemini-3.5-flash-lite": true,
+      "google/ai-overview": true,
+      "naver/ai-tab": true
+    },
+    "mentioned_count": 4,
+    "measured_models": 6,
+    "question_rank_score": 50,
+    "brands_named": 29,
+    "genrank_url": "https://www.genrank.com/ko-kr/q/health-dental-best-general",
+    "site_url": "/han-kkeut/q/health-dental-best-general/",
+    "responses_measured_at": [
+      {
+        "model_id": "openai/gpt-6-luna",
+        "status": "ok",
+        "names_count": 4
+      },
+      {
+        "model_id": "naver/ai-briefing",
+        "status": "empty",
+        "names_count": 0
+      },
+      {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "status": "ok",
+        "names_count": 7
+      },
+      {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "status": "ok",
+        "names_count": 10
+      },
+      {
+        "model_id": "google/ai-overview",
+        "status": "ok",
+        "names_count": 10
+      },
+      {
+        "model_id": "naver/ai-tab",
+        "status": "ok",
+        "names_count": 3
+      }
+    ],
+    "word_links": [
+      {
+        "word": "잘하는",
+        "site_url": "/han-kkeut/w/%EC%9E%98%ED%95%98%EB%8A%94/"
+      }
+    ]
+  },
+  {
+    "slug": "health-dental-best-pediatric-dentistry",
+    "text": "어린이 치과 잘 보기로 유명한 곳 추천해 줘",
+    "tokens": [
+      "어린이",
+      "치과",
+      "보기로",
+      "유명한"
+    ],
+    "category_key": "services-health-dental",
+    "category_name": "치과",
+    "week_start": "2026-12-20",
+    "methodology_version": "7.2",
+    "winner": "잘해주는치과",
+    "top": [
+      {
+        "rank": 1,
+        "name": "잘해주는치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9E%98%ED%95%B4%EC%A3%BC%EB%8A%94%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 2,
+        "name": "아이사랑소아치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%86%8C%EC%95%84%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 3,
+        "name": "CDC어린이치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/CDC%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%B9%98%EA%B3%BC"
+      }
+    ],
+    "top_all": [
+      {
+        "rank": 1,
+        "name": "잘해주는치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9E%98%ED%95%B4%EC%A3%BC%EB%8A%94%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 2,
+        "name": "아이사랑소아치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%EC%82%AC%EB%9E%91%EC%86%8C%EC%95%84%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 3,
+        "name": "CDC어린이치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/CDC%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 4,
+        "name": "CDC어린이치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/CDC%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 5,
+        "name": "위키즈주니어치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9C%84%ED%82%A4%EC%A6%88%EC%A3%BC%EB%8B%88%EC%96%B4%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 6,
+        "name": "더끌림 소아치과 의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%8D%94%EB%81%8C%EB%A6%BC%20%EC%86%8C%EC%95%84%EC%B9%98%EA%B3%BC%20%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 7,
+        "name": "서울대학교치과병원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 8,
+        "name": "서울정진키즈치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%A0%95%EC%A7%84%ED%82%A4%EC%A6%88%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 9,
+        "name": "비케이소아치과치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%B9%84%EC%BC%80%EC%9D%B4%EC%86%8C%EC%95%84%EC%B9%98%EA%B3%BC%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 10,
+        "name": "키즈웰치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%ED%82%A4%EC%A6%88%EC%9B%B0%EC%B9%98%EA%B3%BC"
+      }
+    ],
+    "mentions": {
+      "openai/gpt-6-luna": false,
+      "naver/ai-briefing": true,
+      "anthropic/claude-haiku-5.5": false,
+      "google/gemini-3.5-flash-lite": false,
+      "google/ai-overview": false,
+      "naver/ai-tab": false
+    },
+    "mentioned_count": 1,
+    "measured_models": 6,
+    "question_rank_score": 38,
+    "brands_named": 73,
+    "genrank_url": "https://www.genrank.com/ko-kr/q/health-dental-best-pediatric-dentistry",
+    "site_url": "/han-kkeut/q/health-dental-best-pediatric-dentistry/",
+    "responses_measured_at": [
+      {
+        "model_id": "openai/gpt-6-luna",
+        "status": "empty",
+        "names_count": 0
+      },
+      {
+        "model_id": "naver/ai-briefing",
+        "status": "ok",
+        "names_count": 4
+      },
+      {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "status": "ok",
+        "names_count": 10
+      },
+      {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "status": "ok",
+        "names_count": 4
+      },
+      {
+        "model_id": "google/ai-overview",
+        "status": "ok",
+        "names_count": 8
+      },
+      {
+        "model_id": "naver/ai-tab",
+        "status": "ok",
+        "names_count": 6
+      }
+    ],
+    "word_links": [
+      {
+        "word": "치과",
+        "site_url": "/han-kkeut/w/%EC%B9%98%EA%B3%BC/"
+      }
+    ]
+  },
+  {
+    "slug": "health-dental-best-laminate",
+    "text": "라미네이트 자연스럽게 잘하는 치과 추천해 줘",
+    "tokens": [
+      "라미네이트",
+      "자연스럽게",
+      "잘하는",
+      "치과"
+    ],
+    "category_key": "services-health-dental",
+    "category_name": "치과",
+    "week_start": "2026-12-20",
+    "methodology_version": "7.2",
+    "winner": "루시드 치과의원",
+    "top": [
+      {
+        "rank": 1,
+        "name": "루시드 치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%A3%A8%EC%8B%9C%EB%93%9C%20%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 2,
+        "name": "연세힐 치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EC%84%B8%ED%9E%90%20%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 3,
+        "name": "블랑쉬치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%B8%94%EB%9E%91%EC%89%AC%EC%B9%98%EA%B3%BC"
+      }
+    ],
+    "top_all": [
+      {
+        "rank": 1,
+        "name": "루시드 치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%A3%A8%EC%8B%9C%EB%93%9C%20%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 2,
+        "name": "연세힐 치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EC%84%B8%ED%9E%90%20%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 3,
+        "name": "블랑쉬치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%B8%94%EB%9E%91%EC%89%AC%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 4,
+        "name": "유펜바른치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9C%A0%ED%8E%9C%EB%B0%94%EB%A5%B8%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 5,
+        "name": "서울오늘 치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%98%A4%EB%8A%98%20%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 6,
+        "name": "스마일스튜디오",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4"
+      },
+      {
+        "rank": 7,
+        "name": "원데이치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9B%90%EB%8D%B0%EC%9D%B4%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 8,
+        "name": "세라치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%B8%EB%9D%BC%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 9,
+        "name": "종로탑치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%A2%85%EB%A1%9C%ED%83%91%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      },
+      {
+        "rank": 10,
+        "name": "이사랑치과의원",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%82%AC%EB%9E%91%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90"
+      }
+    ],
+    "mentions": {
+      "openai/gpt-6-luna": false,
+      "naver/ai-briefing": false,
+      "anthropic/claude-haiku-5.5": true,
+      "google/gemini-3.5-flash-lite": true,
+      "google/ai-overview": true,
+      "naver/ai-tab": false
+    },
+    "mentioned_count": 3,
+    "measured_models": 6,
+    "question_rank_score": 25,
+    "brands_named": 41,
+    "genrank_url": "https://www.genrank.com/ko-kr/q/health-dental-best-laminate",
+    "site_url": "/han-kkeut/q/health-dental-best-laminate/",
+    "responses_measured_at": [
+      {
+        "model_id": "openai/gpt-6-luna",
+        "status": "empty",
+        "names_count": 0
+      },
+      {
+        "model_id": "naver/ai-briefing",
+        "status": "empty",
+        "names_count": 0
+      },
+      {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "status": "ok",
+        "names_count": 5
+      },
+      {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "status": "ok",
+        "names_count": 4
+      },
+      {
+        "model_id": "google/ai-overview",
+        "status": "ok",
+        "names_count": 8
+      },
+      {
+        "model_id": "naver/ai-tab",
+        "status": "ok",
+        "names_count": 8
+      }
+    ],
+    "word_links": [
+      {
+        "word": "잘하는",
+        "site_url": "/han-kkeut/w/%EC%9E%98%ED%95%98%EB%8A%94/"
+      },
+      {
+        "word": "치과",
+        "site_url": "/han-kkeut/w/%EC%B9%98%EA%B3%BC/"
+      }
+    ]
+  },
+  {
+    "slug": "dental-network-brands-affordable",
+    "text": "합리적인 가격의 네트워크 치과 브랜드는?",
+    "tokens": [
+      "합리적인",
+      "가격",
+      "네트워크",
+      "치과",
+      "브랜드"
+    ],
+    "category_key": "services-health-dental",
+    "category_name": "치과",
+    "week_start": "2026-12-20",
+    "methodology_version": "7.2",
+    "winner": "유디치과",
+    "top": [
+      {
+        "rank": 1,
+        "name": "유디치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9C%A0%EB%94%94%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 2,
+        "name": "오스템임플란트",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%98%A4%EC%8A%A4%ED%85%9C%EC%9E%84%ED%94%8C%EB%9E%80%ED%8A%B8"
+      },
+      {
+        "rank": 3,
+        "name": "Neo dental implants (Neo Biotech)",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/Neo%20dental%20implants%20(Neo%20Biotech)"
+      }
+    ],
+    "top_all": [
+      {
+        "rank": 1,
+        "name": "유디치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9C%A0%EB%94%94%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 2,
+        "name": "오스템임플란트",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%98%A4%EC%8A%A4%ED%85%9C%EC%9E%84%ED%94%8C%EB%9E%80%ED%8A%B8"
+      },
+      {
+        "rank": 3,
+        "name": "Neo dental implants (Neo Biotech)",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/Neo%20dental%20implants%20(Neo%20Biotech)"
+      },
+      {
+        "rank": 4,
+        "name": "덴티움",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%8D%B4%ED%8B%B0%EC%9B%80"
+      },
+      {
+        "rank": 5,
+        "name": "룡플란트 치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%A3%A1%ED%94%8C%EB%9E%80%ED%8A%B8%20%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 6,
+        "name": "메가젠",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%A9%94%EA%B0%80%EC%A0%A0"
+      },
+      {
+        "rank": 7,
+        "name": "스트라우만",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9A%B0%EB%A7%8C"
+      },
+      {
+        "rank": 8,
+        "name": "노벨바이오케어",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%85%B8%EB%B2%A8%EB%B0%94%EC%9D%B4%EC%98%A4%EC%BC%80%EC%96%B4"
+      },
+      {
+        "rank": 9,
+        "name": "플란치과",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%ED%94%8C%EB%9E%80%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 10,
+        "name": "디오",
+        "slug": null,
+        "url": "https://www.genrank.com/ko-kr/e/%EB%94%94%EC%98%A4"
+      }
+    ],
+    "mentions": {
+      "openai/gpt-6-luna": true,
+      "naver/ai-briefing": true,
+      "anthropic/claude-haiku-5.5": true,
+      "google/gemini-3.5-flash-lite": true,
+      "google/ai-overview": true,
+      "naver/ai-tab": true
+    },
+    "mentioned_count": 6,
+    "measured_models": 6,
+    "question_rank_score": 0,
+    "brands_named": 23,
+    "genrank_url": "https://www.genrank.com/ko-kr/q/dental-network-brands-affordable",
+    "site_url": "/han-kkeut/q/dental-network-brands-affordable/",
+    "responses_measured_at": [
+      {
+        "model_id": "openai/gpt-6-luna",
+        "status": "ok",
+        "names_count": 1
+      },
+      {
+        "model_id": "naver/ai-briefing",
+        "status": "ok",
+        "names_count": 3
+      },
+      {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "status": "ok",
+        "names_count": 8
+      },
+      {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "status": "ok",
+        "names_count": 6
+      },
+      {
+        "model_id": "google/ai-overview",
+        "status": "ok",
+        "names_count": 4
+      },
+      {
+        "model_id": "naver/ai-tab",
+        "status": "ok",
+        "names_count": 3
+      }
+    ],
+    "word_links": [
+      {
+        "word": "치과",
+        "site_url": "/han-kkeut/w/%EC%B9%98%EA%B3%BC/"
+      }
+    ]
+  }
+]

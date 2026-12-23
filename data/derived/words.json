@@ -1,0 +1,98 @@
+[
+  {
+    "word": "잘하는",
+    "representative": true,
+    "disjoint": true,
+    "by_category": [
+      {
+        "category_key": "services-health-dental",
+        "category_name": "치과",
+        "word": "잘하는",
+        "nA": 3,
+        "nB": 2,
+        "n": 5,
+        "questionsA": [
+          "health-dental-best-wisdom-tooth",
+          "health-dental-best-general",
+          "health-dental-best-laminate"
+        ],
+        "questionsB": [
+          "health-dental-best-pediatric-dentistry",
+          "dental-network-brands-affordable"
+        ],
+        "winnersA": [
+          "서울0.1치과",
+          "서울대학교치과병원",
+          "루시드 치과의원"
+        ],
+        "winnersB": [
+          "잘해주는치과",
+          "유디치과"
+        ],
+        "distinctA": 3,
+        "distinctB": 2,
+        "overlap": [],
+        "disjoint": true,
+        "topA": "서울0.1치과",
+        "topB": "잘해주는치과",
+        "representative": true
+      }
+    ],
+    "nA": 3,
+    "nB": 2,
+    "distinctA": 3,
+    "distinctB": 2,
+    "site_url": "/han-kkeut/w/%EC%9E%98%ED%95%98%EB%8A%94/",
+    "topA": "서울0.1치과",
+    "topB": "잘해주는치과",
+    "overlap": []
+  },
+  {
+    "word": "치과",
+    "representative": false,
+    "disjoint": true,
+    "by_category": [
+      {
+        "category_key": "services-health-dental",
+        "category_name": "치과",
+        "word": "치과",
+        "nA": 4,
+        "nB": 1,
+        "n": 5,
+        "questionsA": [
+          "health-dental-best-wisdom-tooth",
+          "health-dental-best-pediatric-dentistry",
+          "health-dental-best-laminate",
+          "dental-network-brands-affordable"
+        ],
+        "questionsB": [
+          "health-dental-best-general"
+        ],
+        "winnersA": [
+          "서울0.1치과",
+          "잘해주는치과",
+          "루시드 치과의원",
+          "유디치과"
+        ],
+        "winnersB": [
+          "서울대학교치과병원"
+        ],
+        "distinctA": 4,
+        "distinctB": 1,
+        "overlap": [],
+        "disjoint": true,
+        "topA": "서울0.1치과",
+        "topB": "서울대학교치과병원",
+        "representative": false
+      }
+    ],
+    "nA": 4,
+    "nB": 1,
+    "distinctA": 4,
+    "distinctB": 1,
+    "site_url": "/han-kkeut/w/%EC%B9%98%EA%B3%BC/",
+    "topA": "서울0.1치과",
+    "topB": "서울대학교치과병원",
+    "overlap": []
+  }
+]

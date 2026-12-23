@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "generated_at": "2026-12-23T13:40:00+09:00",
+    "snapshot_source": "public-page-manual"
+  },
+  "total": 1,
+  "categories": [
+    {
+      "key": "services-health-dental",
+      "name_ko": "치과",
+      "name_en": "Dental",
+      "name_ja": null,
+      "level": 2,
+      "geo_mode": "country",
+      "parent_key": "services-health",
+      "questions": 5,
+      "regional_questions": 73,
+      "brands": 216,
+      "leaders": [
+        {
+          "id": null,
+          "slug": "서울대학교치과병원",
+          "name": "서울대학교치과병원",
+          "score": 106.6
+        },
+        {
+          "id": null,
+          "slug": "유디치과",
+          "name": "유디치과",
+          "score": 89.0
+        },
+        {
+          "id": null,
+          "slug": "연세대학교 치과대학병원",
+          "name": "연세대학교 치과대학병원",
+          "score": 73.6
+        }
+      ]
+    }
+  ]
+}

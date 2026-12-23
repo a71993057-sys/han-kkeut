@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "generated_at": "2026-12-23T13:40:00+09:00",
+    "snapshot_source": "public-page-manual"
+  },
+  "models": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "ChatGPT",
+      "provider": "OpenAI",
+      "weight": 0.25,
+      "effective_from": null,
+      "web_search": true,
+      "collection": "api"
+    },
+    {
+      "model_id": "naver/ai-briefing",
+      "name": "네이버 AI 브리핑",
+      "provider": "NAVER",
+      "weight": 0.23,
+      "effective_from": null,
+      "web_search": true,
+      "collection": "serp"
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude",
+      "provider": "Anthropic",
+      "weight": 0.19,
+      "effective_from": null,
+      "web_search": true,
+      "collection": "api"
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini",
+      "provider": "Google",
+      "weight": 0.16,
+      "effective_from": null,
+      "web_search": true,
+      "collection": "api"
+    },
+    {
+      "model_id": "google/ai-overview",
+      "name": "구글 AI 개요",
+      "provider": "Google",
+      "weight": 0.09,
+      "effective_from": null,
+      "web_search": true,
+      "collection": "serp"
+    },
+    {
+      "model_id": "naver/ai-tab",
+      "name": "네이버 AI탭",
+      "provider": "NAVER",
+      "weight": 0.08,
+      "effective_from": null,
+      "web_search": true,
+      "collection": "serp"
+    }
+  ],
+  "retired": []
+}

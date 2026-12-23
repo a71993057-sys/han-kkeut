@@ -1,0 +1,51 @@
+[
+  {
+    "key": "services-health-dental",
+    "name": "치과",
+    "name_en": "Dental",
+    "name_ja": null,
+    "parent_key": "services-health",
+    "questions": 5,
+    "winner_count": 5,
+    "winners": [
+      "서울0.1치과",
+      "서울대학교치과병원",
+      "잘해주는치과",
+      "루시드 치과의원",
+      "유디치과"
+    ],
+    "brands": 216,
+    "regional_questions": 73,
+    "leaders": [
+      {
+        "rank": 1,
+        "name": "서울대학교치과병원",
+        "score": 106.6,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90"
+      },
+      {
+        "rank": 2,
+        "name": "유디치과",
+        "score": 89,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%9C%A0%EB%94%94%EC%B9%98%EA%B3%BC"
+      },
+      {
+        "rank": 3,
+        "name": "연세대학교 치과대학병원",
+        "score": 73.6,
+        "url": "https://www.genrank.com/ko-kr/e/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%B9%98%EA%B3%BC%EB%8C%80%ED%95%99%EB%B3%91%EC%9B%90"
+      }
+    ],
+    "week_start": "2026-12-20",
+    "methodology_version": "7.2",
+    "genrank_url": "https://www.genrank.com/ko-kr/c/services-health-dental",
+    "site_url": "/han-kkeut/c/services-health-dental/",
+    "question_slugs": [
+      "health-dental-best-wisdom-tooth",
+      "health-dental-best-general",
+      "health-dental-best-pediatric-dentistry",
+      "health-dental-best-laminate",
+      "dental-network-brands-affordable"
+    ]
+  }
+]

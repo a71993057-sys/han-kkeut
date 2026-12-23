@@ -1,0 +1,2041 @@
+{
+  "meta": {
+    "generated_at": "2026-12-23T13:40:00+09:00",
+    "snapshot_source": "public-page-manual",
+    "note": "공개 질문 페이지의 순위(상위 10개)·AI별 답변(나온 순서, 상위 10개까지)·이번 주 응답을 옮겨 API 응답 형식으로 구성. response_text·citations·cells_4w·id는 비어 있음(API 키 연결 후 채워짐)."
+  },
+  "results": [
+    {
+      "question": {
+        "id": "q-health-dental-best-wisdom-tooth",
+        "slug": "health-dental-best-wisdom-tooth",
+        "text": "사랑니 발치 잘하는 치과 추천해 줘",
+        "status": "active",
+        "replaced_by": null,
+        "region_id": null,
+        "intent": null,
+        "topic": "dental",
+        "categories": [
+          "services-health-dental"
+        ]
+      },
+      "week_start": "2026-12-20",
+      "methodology_version": "7.2",
+      "models": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "name": "ChatGPT",
+          "model_label": "GPT-6 Luna",
+          "provider": "OpenAI",
+          "weight": 0.25,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "name": "네이버 AI 브리핑",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.23,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "name": "Claude",
+          "model_label": "Claude Haiku 5.5",
+          "provider": "Anthropic",
+          "weight": 0.19,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "name": "Gemini",
+          "model_label": "Gemini 3.5 Flash-Lite",
+          "provider": "Google",
+          "weight": 0.16,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "name": "구글 AI 개요",
+          "model_label": null,
+          "provider": "Google",
+          "weight": 0.09,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "name": "네이버 AI탭",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.08,
+          "web_search": true,
+          "collection": "serp"
+        }
+      ],
+      "responses": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [],
+          "citations": [],
+          "status": "empty"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울대학교치과병원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세대학교치과대학치과병원",
+              "rank": 2,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "고범연엑스오치과교정과치과의원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "위즈치과의원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "원데이치과의원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "석플란트치과병원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "원치과의원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "원광대학교 대전치과병원",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "이가온치과의원",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "이(e)스타치과의원",
+              "rank": 8,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "스마일치과의원",
+              "rank": 9,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "성심치과의원",
+              "rank": 10,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [],
+          "citations": [],
+          "status": "empty"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "사랑니를부탁해치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "강남사랑니치과",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "세상모든사랑니치과의원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "명동콤비치과의원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "잠실숲사랑니 구강악안면외과 치과의원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "사랑니빠지는구강악안면외과치과의원",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "리플란트치과",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "광안뉴욕치과의원",
+              "rank": 8,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "수성사랑니치과의원",
+              "rank": 9,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "톡톡사랑니치과의원",
+              "rank": 10,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "명동콤비치과의원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "이편한세상치과의원 화곡점",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울선샤인치과의원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "사랑니를부탁해구강악안면외과치과의원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세사랑니치과의원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "메이트치과의원",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울라인치과의원",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세돌담치과의원",
+              "rank": 8,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "종로밀레니엄치과의원",
+              "rank": 9,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울이턱사랑니치과의원",
+              "rank": 10,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        }
+      ],
+      "cells_4w": null,
+      "entities": [
+        {
+          "id": null,
+          "slug": null,
+          "name": "서울0.1치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "연나무치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "사랑니를부탁해치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "아크치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "세상모든사랑니치과의원 (서울 강서구)"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "이엔치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "서울사랑니치과의원 (서울 종로·중구)"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "서울대학교치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "메이트치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "사랑니빠지는구강악안면외과치과의원 (인천 남동구)"
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "q-health-dental-best-general",
+        "slug": "health-dental-best-general",
+        "text": "치과대학병원 중에 진료 잘하는 곳 어디야?",
+        "status": "active",
+        "replaced_by": null,
+        "region_id": null,
+        "intent": null,
+        "topic": "dental",
+        "categories": [
+          "services-health-dental"
+        ]
+      },
+      "week_start": "2026-12-20",
+      "methodology_version": "7.2",
+      "models": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "name": "ChatGPT",
+          "model_label": "GPT-6 Luna",
+          "provider": "OpenAI",
+          "weight": 0.25,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "name": "네이버 AI 브리핑",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.23,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "name": "Claude",
+          "model_label": "Claude Haiku 5.5",
+          "provider": "Anthropic",
+          "weight": 0.19,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "name": "Gemini",
+          "model_label": "Gemini 3.5 Flash-Lite",
+          "provider": "Google",
+          "weight": 0.16,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "name": "구글 AI 개요",
+          "model_label": null,
+          "provider": "Google",
+          "weight": 0.09,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "name": "네이버 AI탭",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.08,
+          "web_search": true,
+          "collection": "serp"
+        }
+      ],
+      "responses": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울대학교치과병원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세대치과대학병원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "경희대치과병원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "부산대학교치과병원",
+              "rank": 4,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [],
+          "citations": [],
+          "status": "empty"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세대학교치과대학병원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "경희대학교치과병원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "양산부산대학교치과병원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "단국대학교치과대학치과병원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "조선대학교치과병원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "경북대학교치과병원",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "건강보험심사평가원",
+              "rank": 7,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울대학교치과병원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세대학교 치과대학병원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "경희대학교치과병원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "강동경희대학교치과병원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울성모병원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "삼성서울병원",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울아산병원",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "부산대학교치과병원",
+              "rank": 8,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "경북대학교치과병원",
+              "rank": 9,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "전남대학교치과병원",
+              "rank": 10,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울대학교치과병원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "관악서울대학교치과병원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세대학교 치과대학병원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "경희대학교 치과병원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "단국대학교 치과대학 죽전치과병원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "단국대학교 치과 대학병원",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "경북대학교 치과병원",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "부산대학교 치과 병원",
+              "rank": 8,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "전남대학교 치과 병원",
+              "rank": 9,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "조선대학교 치과병원",
+              "rank": 10,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울대학교치과병원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세대학교치과대학치과병원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "경희대학교치과병원",
+              "rank": 3,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        }
+      ],
+      "cells_4w": null,
+      "entities": [
+        {
+          "id": null,
+          "slug": null,
+          "name": "서울대학교치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "연세대학교 치과대학병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "경희대학교치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "부산대학교 치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "단국대학교 치과대학병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "경북대학교 치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "조선대학교 치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "전남대학교 치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "양산부산대학교치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "연세대"
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "q-health-dental-best-pediatric-dentistry",
+        "slug": "health-dental-best-pediatric-dentistry",
+        "text": "어린이 치과 잘 보기로 유명한 곳 추천해 줘",
+        "status": "active",
+        "replaced_by": null,
+        "region_id": null,
+        "intent": null,
+        "topic": "dental",
+        "categories": [
+          "services-health-dental"
+        ]
+      },
+      "week_start": "2026-12-20",
+      "methodology_version": "7.2",
+      "models": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "name": "ChatGPT",
+          "model_label": "GPT-6 Luna",
+          "provider": "OpenAI",
+          "weight": 0.25,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "name": "네이버 AI 브리핑",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.23,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "name": "Claude",
+          "model_label": "Claude Haiku 5.5",
+          "provider": "Anthropic",
+          "weight": 0.19,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "name": "Gemini",
+          "model_label": "Gemini 3.5 Flash-Lite",
+          "provider": "Google",
+          "weight": 0.16,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "name": "구글 AI 개요",
+          "model_label": null,
+          "provider": "Google",
+          "weight": 0.09,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "name": "네이버 AI탭",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.08,
+          "web_search": true,
+          "collection": "serp"
+        }
+      ],
+      "responses": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [],
+          "citations": [],
+          "status": "empty"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "잘해주는치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "아이사랑소아치과",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "CDC어린이치과",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "내 아이처럼 치과",
+              "rank": 4,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "사직어린이치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "CDC해운대어린이치과",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "아이샘치과",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "노바어린이치과",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "튼튼이어린이치과",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "영훈의료재단 선치과병원",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "노은어린이치과의원",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "단국대학교치과대학치과병원",
+              "rank": 8,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "고덕아이온소아치과",
+              "rank": 9,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "스카이키즈치과",
+              "rank": 10,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "CDC어린이치과병원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "키즈앤드림치과",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "분당어린이치과",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울해피키즈치과",
+              "rank": 4,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "성남어린이치과 아이편한 소아치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "퍼스트어린이치과의원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "어린왕자치과의원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "안양어린이치과의원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세별소아치과치과의원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세키즈앤틴즈치과",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "동탄아이소망치과소아치과",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세아이웰어린이치과",
+              "rank": 8,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "바르고튼튼한어린이치과의원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "예니어린이치과의원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "이수CDC어린이치과의원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "리틀스마일소아치과의원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "앙쥬소아치과치과의원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "더끌림 소아치과 의원",
+              "rank": 6,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        }
+      ],
+      "cells_4w": null,
+      "entities": [
+        {
+          "id": null,
+          "slug": null,
+          "name": "잘해주는치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "아이사랑소아치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "CDC어린이치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "CDC어린이치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "위키즈주니어치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "더끌림 소아치과 의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "서울대학교치과병원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "서울정진키즈치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "비케이소아치과치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "키즈웰치과"
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "q-health-dental-best-laminate",
+        "slug": "health-dental-best-laminate",
+        "text": "라미네이트 자연스럽게 잘하는 치과 추천해 줘",
+        "status": "active",
+        "replaced_by": null,
+        "region_id": null,
+        "intent": null,
+        "topic": "dental",
+        "categories": [
+          "services-health-dental"
+        ]
+      },
+      "week_start": "2026-12-20",
+      "methodology_version": "7.2",
+      "models": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "name": "ChatGPT",
+          "model_label": "GPT-6 Luna",
+          "provider": "OpenAI",
+          "weight": 0.25,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "name": "네이버 AI 브리핑",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.23,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "name": "Claude",
+          "model_label": "Claude Haiku 5.5",
+          "provider": "Anthropic",
+          "weight": 0.19,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "name": "Gemini",
+          "model_label": "Gemini 3.5 Flash-Lite",
+          "provider": "Google",
+          "weight": 0.16,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "name": "구글 AI 개요",
+          "model_label": null,
+          "provider": "Google",
+          "weight": 0.09,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "name": "네이버 AI탭",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.08,
+          "web_search": true,
+          "collection": "serp"
+        }
+      ],
+      "responses": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [],
+          "citations": [],
+          "status": "empty"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [],
+          "citations": [],
+          "status": "empty"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세힐치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "루시드 치과의원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "에이플러스치과",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "유펜바른치과",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "스마일스튜디오",
+              "rank": 5,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "연세힐치과의원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "루시드 치과의원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "원데이치과",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "365서울원탑치과의원",
+              "rank": 4,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "블랑쉬치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "세라치과의원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "루시드 치과의원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "퍼펙트치과의원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "하루에치과의원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "레브치과",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "명동콤비치과의원",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울리멤버치과",
+              "rank": 8,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "종로탑치과의원",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울이도치과의원",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "바른영치과의원",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "이사랑치과의원",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "라이크치과의원",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "서울닥터한치과의원",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "더스퀘어치과의원",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "한번에치과의원 명동",
+              "rank": 8,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        }
+      ],
+      "cells_4w": null,
+      "entities": [
+        {
+          "id": null,
+          "slug": null,
+          "name": "루시드 치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "연세힐 치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "블랑쉬치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "유펜바른치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "서울오늘 치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "스마일스튜디오"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "원데이치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "세라치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "종로탑치과의원"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "이사랑치과의원"
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "q-dental-network-brands-affordable",
+        "slug": "dental-network-brands-affordable",
+        "text": "합리적인 가격의 네트워크 치과 브랜드는?",
+        "status": "active",
+        "replaced_by": null,
+        "region_id": null,
+        "intent": null,
+        "topic": "dental",
+        "categories": [
+          "services-health-dental"
+        ]
+      },
+      "week_start": "2026-12-20",
+      "methodology_version": "7.2",
+      "models": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "name": "ChatGPT",
+          "model_label": "GPT-6 Luna",
+          "provider": "OpenAI",
+          "weight": 0.25,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "name": "네이버 AI 브리핑",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.23,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "name": "Claude",
+          "model_label": "Claude Haiku 5.5",
+          "provider": "Anthropic",
+          "weight": 0.19,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "name": "Gemini",
+          "model_label": "Gemini 3.5 Flash-Lite",
+          "provider": "Google",
+          "weight": 0.16,
+          "web_search": true,
+          "collection": "api"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "name": "구글 AI 개요",
+          "model_label": null,
+          "provider": "Google",
+          "weight": 0.09,
+          "web_search": true,
+          "collection": "serp"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "name": "네이버 AI탭",
+          "model_label": null,
+          "provider": "NAVER",
+          "weight": 0.08,
+          "web_search": true,
+          "collection": "serp"
+        }
+      ],
+      "responses": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "유디치과",
+              "rank": 1,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "naver/ai-briefing",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "유디치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "Neo dental implants (Neo Biotech)",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "오스템임플란트",
+              "rank": 3,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "유디치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "룡플란트",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "오스템",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "덴티움",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "네오바이오텍",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "디오",
+              "rank": 6,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "스트라우만",
+              "rank": 7,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "노벨바이오케어",
+              "rank": 8,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "유디치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "미르치과 네트워크",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "오스템",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "덴티움",
+              "rank": 4,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "네오",
+              "rank": 5,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "메가젠",
+              "rank": 6,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "google/ai-overview",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "유디치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "플란치과",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "사과나무치과",
+              "rank": 3,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "예치과",
+              "rank": 4,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        },
+        {
+          "model_id": "naver/ai-tab",
+          "measured_at": "2026-12-20T09:00:00+09:00",
+          "week_start": "2026-12-20",
+          "route": "api",
+          "search_location": null,
+          "response_text": null,
+          "entities": [
+            {
+              "id": null,
+              "slug": null,
+              "name": "유디치과",
+              "rank": 1,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "룡플란트 치과",
+              "rank": 2,
+              "role": "answer"
+            },
+            {
+              "id": null,
+              "slug": null,
+              "name": "디오",
+              "rank": 3,
+              "role": "answer"
+            }
+          ],
+          "citations": [],
+          "status": "ok"
+        }
+      ],
+      "cells_4w": null,
+      "entities": [
+        {
+          "id": null,
+          "slug": null,
+          "name": "유디치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "오스템임플란트"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "Neo dental implants (Neo Biotech)"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "덴티움"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "룡플란트 치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "메가젠"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "스트라우만"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "노벨바이오케어"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "플란치과"
+        },
+        {
+          "id": null,
+          "slug": null,
+          "name": "디오"
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "unchanged": []
+}

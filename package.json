@@ -1,0 +1,17 @@
+{
+  "name": "han-kkeut",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "한 끗 — 같은 '치과'도 한 마디에 AI 1위가 바뀝니다. GenRank.com API v2 데이터로 만든 정적 웹 서비스",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "derive": "node scripts/derive.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/tests/",
+    "serve": "node scripts/serve.mjs"
+  }
+}

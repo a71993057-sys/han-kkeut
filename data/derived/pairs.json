@@ -1,0 +1,281 @@
+[
+  {
+    "a": "health-dental-best-pediatric-dentistry",
+    "b": "health-dental-best-laminate",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "어린이",
+      "보기로",
+      "유명한"
+    ],
+    "changedB": [
+      "라미네이트",
+      "자연스럽게",
+      "잘하는"
+    ],
+    "common": [
+      "치과"
+    ],
+    "changedCount": 6,
+    "headlineA": "어린이",
+    "headlineB": "라미네이트",
+    "winnerA": "잘해주는치과",
+    "winnerB": "루시드 치과의원",
+    "sameWinner": false,
+    "featured": true,
+    "a_text": "어린이 치과 잘 보기로 유명한 곳 추천해 줘",
+    "b_text": "라미네이트 자연스럽게 잘하는 치과 추천해 줘",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-wisdom-tooth",
+    "b": "health-dental-best-laminate",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "사랑니",
+      "발치"
+    ],
+    "changedB": [
+      "라미네이트",
+      "자연스럽게"
+    ],
+    "common": [
+      "잘하는",
+      "치과"
+    ],
+    "changedCount": 4,
+    "headlineA": "사랑니",
+    "headlineB": "라미네이트",
+    "winnerA": "서울0.1치과",
+    "winnerB": "루시드 치과의원",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "사랑니 발치 잘하는 치과 추천해 줘",
+    "b_text": "라미네이트 자연스럽게 잘하는 치과 추천해 줘",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-general",
+    "b": "health-dental-best-laminate",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "치과대학병원",
+      "진료"
+    ],
+    "changedB": [
+      "라미네이트",
+      "자연스럽게",
+      "치과"
+    ],
+    "common": [
+      "잘하는"
+    ],
+    "changedCount": 5,
+    "headlineA": "치과대학병원",
+    "headlineB": "라미네이트",
+    "winnerA": "서울대학교치과병원",
+    "winnerB": "루시드 치과의원",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "치과대학병원 중에 진료 잘하는 곳 어디야?",
+    "b_text": "라미네이트 자연스럽게 잘하는 치과 추천해 줘",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-wisdom-tooth",
+    "b": "health-dental-best-general",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "사랑니",
+      "발치",
+      "치과"
+    ],
+    "changedB": [
+      "치과대학병원",
+      "진료"
+    ],
+    "common": [
+      "잘하는"
+    ],
+    "changedCount": 5,
+    "headlineA": "사랑니",
+    "headlineB": "치과대학병원",
+    "winnerA": "서울0.1치과",
+    "winnerB": "서울대학교치과병원",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "사랑니 발치 잘하는 치과 추천해 줘",
+    "b_text": "치과대학병원 중에 진료 잘하는 곳 어디야?",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-wisdom-tooth",
+    "b": "health-dental-best-pediatric-dentistry",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "사랑니",
+      "발치",
+      "잘하는"
+    ],
+    "changedB": [
+      "어린이",
+      "보기로",
+      "유명한"
+    ],
+    "common": [
+      "치과"
+    ],
+    "changedCount": 6,
+    "headlineA": "사랑니",
+    "headlineB": "어린이",
+    "winnerA": "서울0.1치과",
+    "winnerB": "잘해주는치과",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "사랑니 발치 잘하는 치과 추천해 줘",
+    "b_text": "어린이 치과 잘 보기로 유명한 곳 추천해 줘",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-general",
+    "b": "health-dental-best-pediatric-dentistry",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "치과대학병원",
+      "진료",
+      "잘하는"
+    ],
+    "changedB": [
+      "어린이",
+      "치과",
+      "보기로",
+      "유명한"
+    ],
+    "common": [],
+    "changedCount": 7,
+    "headlineA": "치과대학병원",
+    "headlineB": "어린이",
+    "winnerA": "서울대학교치과병원",
+    "winnerB": "잘해주는치과",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "치과대학병원 중에 진료 잘하는 곳 어디야?",
+    "b_text": "어린이 치과 잘 보기로 유명한 곳 추천해 줘",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-laminate",
+    "b": "dental-network-brands-affordable",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "라미네이트",
+      "자연스럽게",
+      "잘하는"
+    ],
+    "changedB": [
+      "합리적인",
+      "가격",
+      "네트워크",
+      "브랜드"
+    ],
+    "common": [
+      "치과"
+    ],
+    "changedCount": 7,
+    "headlineA": "라미네이트",
+    "headlineB": "합리적인",
+    "winnerA": "루시드 치과의원",
+    "winnerB": "유디치과",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "라미네이트 자연스럽게 잘하는 치과 추천해 줘",
+    "b_text": "합리적인 가격의 네트워크 치과 브랜드는?",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-pediatric-dentistry",
+    "b": "dental-network-brands-affordable",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "어린이",
+      "보기로",
+      "유명한"
+    ],
+    "changedB": [
+      "합리적인",
+      "가격",
+      "네트워크",
+      "브랜드"
+    ],
+    "common": [
+      "치과"
+    ],
+    "changedCount": 7,
+    "headlineA": "어린이",
+    "headlineB": "합리적인",
+    "winnerA": "잘해주는치과",
+    "winnerB": "유디치과",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "어린이 치과 잘 보기로 유명한 곳 추천해 줘",
+    "b_text": "합리적인 가격의 네트워크 치과 브랜드는?",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-wisdom-tooth",
+    "b": "dental-network-brands-affordable",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "사랑니",
+      "발치",
+      "잘하는"
+    ],
+    "changedB": [
+      "합리적인",
+      "가격",
+      "네트워크",
+      "브랜드"
+    ],
+    "common": [
+      "치과"
+    ],
+    "changedCount": 7,
+    "headlineA": "사랑니",
+    "headlineB": "합리적인",
+    "winnerA": "서울0.1치과",
+    "winnerB": "유디치과",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "사랑니 발치 잘하는 치과 추천해 줘",
+    "b_text": "합리적인 가격의 네트워크 치과 브랜드는?",
+    "a_category_key": "services-health-dental"
+  },
+  {
+    "a": "health-dental-best-general",
+    "b": "dental-network-brands-affordable",
+    "category_key": "services-health-dental",
+    "changedA": [
+      "치과대학병원",
+      "진료",
+      "잘하는"
+    ],
+    "changedB": [
+      "합리적인",
+      "가격",
+      "네트워크",
+      "치과",
+      "브랜드"
+    ],
+    "common": [],
+    "changedCount": 8,
+    "headlineA": "치과대학병원",
+    "headlineB": "합리적인",
+    "winnerA": "서울대학교치과병원",
+    "winnerB": "유디치과",
+    "sameWinner": false,
+    "featured": false,
+    "a_text": "치과대학병원 중에 진료 잘하는 곳 어디야?",
+    "b_text": "합리적인 가격의 네트워크 치과 브랜드는?",
+    "a_category_key": "services-health-dental"
+  }
+]
