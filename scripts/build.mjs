@@ -111,7 +111,7 @@ export async function buildSite({ repoRoot = REPO_ROOT, outDir = null, skipOg = 
 
   // ---------- 단어 ----------
   for (const w of words) {
-    const ogFile = `og/w-${safeFileName(encodeURIComponent(w.word))}.png`;
+    const ogFile = `og/w-${w.word}.png`;
     ogEntries.push({
       file: ogFile,
       kicker: '한 끗 · AI 추천을 바꾸는 말',
@@ -119,7 +119,8 @@ export async function buildSite({ repoRoot = REPO_ROOT, outDir = null, skipOg = 
       subtitle: `들어간 질문 ${w.nA}개 · 1위 ${w.distinctA}가지 / 아닌 질문 ${w.nB}개 · 1위 ${w.distinctB}가지`,
       footer: `출처: GenRank.com · ${meta.week_start} 주(${meta.week_label})`
     });
-    const file = path.join(dist, 'w', encodeURIComponent(w.word), 'index.html');
+    // 폴더·파일 이름은 한글 그대로 두고, 주소에서만 퍼센트 인코딩한다(정적 서버가 디코딩해 찾는다).
+    const file = path.join(dist, 'w', w.word, 'index.html');
     await writeText(file, renderWord(ctx, w, { ogImage: ogFile, canonical: absoluteUrl(`/w/${encodeURIComponent(w.word)}/`, baseUrl) }));
     pages.push({ path: `/w/${encodeURIComponent(w.word)}/`, lastmod: meta.week_start, priority: '0.6' });
   }
@@ -153,7 +154,7 @@ export async function buildSite({ repoRoot = REPO_ROOT, outDir = null, skipOg = 
 function headAndShell(ctx, opts, content, { bodyAttrs = '', jsonLd = null, mainAttrs = '' } = {}) {
   const { copy, meta, basePath, scope } = ctx;
   const { title, description, canonical, ogImage, pageType = 'website', bodyClass = '', noindex = false } = opts;
-  const ogUrl = absoluteUrl(ogImage, ctx.baseUrl);
+  const ogUrl = absoluteUrl(encodeUrlPath(ogImage), ctx.baseUrl);
   const ld = jsonLd ? `<script type="application/ld+json">${jsonForScript(jsonLd)}</script>` : '';
   const robots = noindex ? '<meta name="robots" content="noindex">' : '';
   const nav = [
@@ -807,6 +808,11 @@ function renderSitemap(baseUrl, pages) {
 
 function safeFileName(value) {
   return String(value).replace(/[^A-Za-z0-9._-]/g, '_');
+}
+
+// 'og/w-잘하는.png' → 'og/w-%EC%9E%98%ED%95%98%EB%8A%94.png'
+function encodeUrlPath(p) {
+  return String(p).split('/').map((seg) => encodeURIComponent(seg)).join('/');
 }
 
 async function copyDir(from, to) {

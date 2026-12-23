@@ -218,12 +218,13 @@ test('sitemap·robots·404·색인 파일', async () => {
   const htmlAll = await Promise.all((await walk(outDir)).filter((f) => f.endsWith('.html')).map((f) => fs.readFile(f, 'utf8')));
   for (const entry of manifest) {
     const basename = path.basename(entry.file);
-    assert.ok(htmlAll.some((h) => h.includes(`/han-kkeut/og/${basename}`)), `og:image 참조 없음: ${entry.file}`);
+    const encoded = encodeURIComponent(basename);
+    assert.ok(htmlAll.some((h) => h.includes(`/han-kkeut/og/${encoded}`) || h.includes(`/han-kkeut/og/${basename}`)), `og:image 참조 없음: ${entry.file}`);
   }
 });
 
 test('단어 페이지: 표본 수를 함께 적고 공식 순위 아님을 밝힌다', async () => {
-  const f = path.join(outDir, 'w', encodeURIComponent('잘하는'), 'index.html');
+  const f = path.join(outDir, 'w', '잘하는', 'index.html');
   const html = await fs.readFile(f, 'utf8');
   assert.ok(html.includes('잘하는'));
   assert.ok(html.includes('들어간 질문 <strong>3개</strong>'));
