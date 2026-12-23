@@ -1,0 +1,60 @@
+name: refresh-data
+
+# 매주 월요일 09:00 KST (일요일 00:00 UTC)에 새로 완료된 측정 주를 GenRank.com API v2에서 읽는다.
+# 일요일(KST)에 수동 실행하면 refresh.mjs 안의 가드가 API를 부르지 않고 끝난다.
+on:
+  schedule:
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Refresh snapshot (GENRANK_API_KEY는 Secret에서만 주입)
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: npm run refresh
+
+      - name: Commit new snapshot
+        id: commit
+        run: |
+          set -euo pipefail
+          NEW_SNAP=$(git status --porcelain data/snapshots | awk '$1 == "??" {print $2}' | head -n 1 || true)
+          NEW_SNAP=${NEW_SNAP%/}
+          if [ -z "$NEW_SNAP" ]; then
+            echo "새 스냅샷 없음 — 커밋하지 않습니다."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          WEEK_START=$(node -e "const m=JSON.parse(require('fs').readFileSync('data/snapshots/'+process.argv[1].split('/').pop()+'/snapshot.json','utf8'));console.log(m.week_start)" "$NEW_SNAP")
+          WEEK_LABEL=$(node -e "const m=JSON.parse(require('fs').readFileSync('data/snapshots/'+process.argv[1].split('/').pop()+'/snapshot.json','utf8'));console.log(m.week_label)" "$NEW_SNAP")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots data/refresh-status.json docs/quota-log.md
+          git commit -m "chore(data): ${WEEK_LABEL} 주 (${WEEK_START})"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "week=${WEEK_LABEL} (${WEEK_START})"
+
+      - name: Trigger deploy workflow
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main
